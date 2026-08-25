@@ -12,11 +12,11 @@ Batch 3: optimal stratified probe allocation under a fraud-loss budget.
 
 from . import (
     adapters, allocation, cost, costsens, diagnostics, identification,
-    policy, probe, schema, split,
+    policy, probe, reveal, schema, split,
 )
 
 __all__ = [
     "adapters", "allocation", "cost", "costsens", "diagnostics",
-    "identification", "policy", "probe", "schema", "split",
+    "identification", "policy", "probe", "reveal", "schema", "split",
 ]
 __version__ = "0.1.0"
